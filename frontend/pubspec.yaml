@@ -1,0 +1,38 @@
+name: frontend
+description: "DEMO CINAX - Ultimate Full Stack Laundry Management & Social Community Platform"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.7.0
+  go_router: ^14.6.2
+  provider: ^6.1.2
+  shared_preferences: ^2.3.5
+  flutter_secure_storage: ^9.2.4
+  image_picker: ^1.1.2
+  camera: ^0.11.0+2
+  geolocator: ^13.0.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  socket_io_client: ^3.0.2
+  cached_network_image: ^3.4.1
+  flutter_local_notifications: ^18.0.1
+  intl: ^0.20.2
+  fl_chart: ^0.70.2
+  qr_flutter: ^4.1.0
+  permission_handler: ^11.3.1
+  share_plus: ^10.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
